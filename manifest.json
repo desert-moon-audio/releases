@@ -90,5 +90,9 @@
  "blackmagic": {
   "version": "1.0.0",
   "url": "https://github.com/desert-moon-audio/releases/releases/download/blackmagic-v1.0.0/Black.Magic.1.0.0.zip"
+ },
+ "bleed": {
+  "version": "1.0.0",
+  "url": "https://github.com/desert-moon-audio/releases/releases/download/bleed-v1.0.0/Bleed.1.0.0.zip"
  }
 }
